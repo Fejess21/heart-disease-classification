@@ -105,8 +105,8 @@ All models were evaluated on the held-out test set across five classification me
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/Fejess21/heart-disease-classification.git
+   cd heart-disease-classification
    ```
 
 2. **Install the required dependencies:**
